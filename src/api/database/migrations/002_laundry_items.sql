@@ -1,0 +1,1 @@
+-- Placeholder for tabel laundry dan detail.

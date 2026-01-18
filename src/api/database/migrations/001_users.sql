@@ -1,0 +1,1 @@
+-- Placeholder for tabel pengguna dan peran (user, admin, owner).
